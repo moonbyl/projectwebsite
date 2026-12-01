@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Favorite Marvel Superheroes</title>
+
+    <style>
+        /* CSS makes the page look nice. */
+        /* The whole page */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #eeeeee;   /* light gray */
+            margin: 0;
+        }
+
+        /* Keeps the content in the middle of the page */
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* The dark bar at the top */
+        nav {
+            background-color: #343a40;   /* dark gray */
+            color: white;
+            padding: 18px 0;
+            font-size: 20px;
+        }
+
+        /* The big red banner */
+        .banner {
+            background-color: #dc484b;   /* red */
+            color: white;
+            text-align: center;
+            padding: 55px 20px;
+        }
+
+        .banner h1 {
+            font-size: 56px;
+        }
+
+        .banner p {
+            font-size: 20px;
+        }
+
+        /* The part with the 3 heroes */
+        .heroes-section {
+            text-align: center;
+            padding: 55px 0;
+        }
+
+        .small-text {
+            color: gray;
+        }
+
+        /* The row that holds the 3 cards */
+        .cards {
+            display: flex;               /* put the cards side by side */
+            gap: 25px;                   /* space between the cards */
+            margin-top: 40px;
+        }
+
+        /* One hero card */
+        .card {
+            flex: 1;                     /* all 3 cards are the same size */
+            border: 1px solid #dddddd;
+            border-radius: 5px;
+            text-align: left;
+            overflow: hidden;
+        }
+
+        .card img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;           /* crops the picture to fit nicely */
+            display: block;
+        }
+
+        .card-text {
+            padding: 16px;
+        }
+
+        /* The "About" part */
+        .about {
+            background-color: #e5e5e5;   /* a little darker gray */
+            text-align: center;
+            padding: 60px 20px;
+        }
+
+        /* The bottom of the page */
+        footer {
+            background-color: #343a40;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAV: the dark bar at the top -->
+    <nav>
+        <div class="container">Marvel Heroes</div>
+    </nav>
+
+    <!-- BANNER: the big red title -->
+    <header class="banner">
+        <h1>My Favorite Marvel Superheroes</h1>
+        <p>A tribute to the most iconic heroes of the Marvel Universe</p>
+    </header>
+
+    <!-- HEROES: the 3 hero cards -->
+    <section class="heroes-section">
+        <div class="container">
+
+            <h2>Top Marvel Heroes</h2>
+            <p class="small-text">Here are some of my all-time favorites.</p>
+
+            <div class="cards">
+
+                <!-- Card 1 -->
+                <div class="card">
+                    <img src="images/ironman.jpg" alt="Iron Man">
+                    <div class="card-text">
+                        <h3>Iron Man</h3>
+                        <p>Genius billionaire Tony Stark, who built a high-tech suit of armor and became Iron Man to protect the world.</p>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="card">
+                    <img src="images/spiderman.jpg" alt="Spider-Man">
+                    <div class="card-text">
+                        <h3>Spider-Man</h3>
+                        <p>Peter Parker, bitten by a radioactive spider, uses his powers to fight crime while juggling life as a student.</p>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="card">
+                    <img src="images/captainamerica.jpeg" alt="Captain America">
+                    <div class="card-text">
+                        <h3>Captain America</h3>
+                        <p>Steve Rogers, enhanced to the peak of human perfection, fights for freedom as Captain America.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT: a little info about the page -->
+    <section class="about">
+        <h2>About This Page</h2>
+        <p>This website is a fan-made tribute to the Marvel superheroes who have inspired millions. No JavaScript, just pure HTML and CSS!</p>
+    </section>
+
+    <!-- FOOTER: the bottom of the page -->
+    <footer>
+        <p>© 2026 My Marvel Favorites</p>
+    </footer>
+
+    <!--
+        TRY THIS!
+        1. Change #dc484b (the red banner) to "purple". What happens?
+        2. Change "gap: 25px" to "gap: 60px". What happens?
+        3. Change "Iron Man" to your own favorite hero!
+        4. Copy one card and add a 4th hero!
+    -->
+
+</body>
+</html>
