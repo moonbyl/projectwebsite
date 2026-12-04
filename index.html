@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Syarifa Hadiatussobrina | Portfolio</title>
+</head>
+
+<body>
+
+    <!-- ===================================================== -->
+    <!-- BAGIAN 1: HTML = kerangka rumah (isi halaman)         -->
+    <!-- ===================================================== -->
+
+    <!-- MENU di atas -->
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- KEPALA: foto dan nama -->
+    <header>
+        <img class="photo" src="images/profile.jpeg" alt="My photo">
+        <h1>Hi, I'm Syarifa!</h1>
+        <p>I am aBeginner Developer | Tech Enthusiast.</p>
+    </header>
+
+    <!-- TENTANG AKU -->
+    <section id="about">
+        <h2>About Me</h2>
+        <p>Hello! My name is Syarifa Hadiatussobrina. I am an Electrical Engineering graduate from the University of Mataram, Indonesia, with a strong interest in Information Technology, programming, and web development.</p>
+        <p>I enjoy learning new technologies, building creative projects, and solving problems through technology. I have experience in developing applications, managing databases, and working with various programming languages.</p>
+    </section>
+
+    <!-- KEAHLIAN -->
+    <section id="skills" class="gray">
+        <h2>My Skills</h2>
+        <span class="skill">Python</span>
+        <span class="skill">HTML</span>
+        <span class="skill">CSS</span>
+    </section>
+
+    <!-- PROYEK -->
+    <section id="projects">
+        <h2>My Projects</h2>
+
+        <div class="card">
+            <img src="images/project1.jpg" alt="Project 1">
+            <h3>Discount Calculator</h3>
+            <p>A Python-based application that calculates product discounts and helps users find the final price quickly and easily.</p>
+        </div>
+    </section>
+
+    <!-- KONTAK -->
+    <section id="contact" class="gray">
+        <h2>Contact Me</h2>
+        <p>Email: syarifasobrina@gmail.com</p>
+        <p>GitHub: github.com/moonbyll</p>
+    </section>
+
+    <!-- BAWAH -->
+    <footer>
+        <p>© 2026 Syarifa Hadiatussobrina</p>
+    </footer>
+
+
+    <!-- ===================================================== -->
+    <!-- BAGIAN 2: CSS = cat dan hiasan rumah                  -->
+    <!-- ===================================================== -->
+    <style>
+        /* Seluruh halaman */
+        body {
+            font-family: Arial, sans-serif;   /* jenis huruf */
+            margin: 0;                        /* tidak ada jarak di pinggir */
+            text-align: center;               /* semua tulisan di tengah */
+            background-color: white;
+        }
+
+        /* Menu di atas */
+        nav {
+            background-color: #0f6b66;        /* hijau tua */
+            padding: 15px;                    /* ruang di dalam kotak */
+        }
+
+        nav a {
+            color: white;                     /* tulisan putih */
+            margin: 0 12px;                   /* jarak antar menu */
+            text-decoration: none;            /* hilangkan garis bawah */
+        }
+
+        /* Kepala */
+        header {
+            background-color: #1f9d8f;        /* hijau muda */
+            color: white;
+            padding: 50px 20px;
+        }
+
+        /* Foto bulat */
+        .photo {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;               /* 50% = bulat */
+            border: 5px solid white;          /* garis tepi putih */
+            object-fit: cover;                /* foto dipotong rapi */
+        }
+
+        /* Semua bagian (About, Skills, dst.) */
+        section {
+            padding: 40px 20px;
+        }
+
+        /* Bagian dengan latar abu-abu */
+        .gray {
+            background-color: #eeeeee;
+        }
+
+        h2 {
+            color: #0f6b66;
+        }
+
+        /* Label keahlian */
+        .skill {
+            background-color: #0f6b66;
+            color: white;
+            padding: 8px 18px;
+            border-radius: 20px;              /* sudut membulat */
+            margin: 5px;
+            display: inline-block;            /* biar bisa sejajar */
+        }
+
+        /* Kotak proyek */
+        .card {
+            border: 2px solid #0f6b66;
+            border-radius: 10px;
+            padding: 15px;
+            margin: 20px auto;                /* auto = ke tengah */
+            max-width: 350px;
+        }
+
+        .card img {
+            width: 100%;                      /* gambar selebar kotak */
+            height: 180px;
+            object-fit: cover;
+        }
+
+        /* Bagian bawah */
+        footer {
+            background-color: #333333;        /* abu-abu gelap */
+            color: white;
+            padding: 20px;
+        }
+    </style>
+
+</body>
+</html>
