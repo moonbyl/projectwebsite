@@ -2,168 +2,153 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>My Favorite Marvel Superheroes</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Syarifa Hadiatussobrina | Portfolio</title>
 </head>
 
 <body>
 
-    <!-- NAV: the dark bar at the top -->
+    <!-- ===================================================== -->
+    <!-- BAGIAN 1: HTML = kerangka rumah (isi halaman)         -->
+    <!-- ===================================================== -->
+
+    <!-- MENU di atas -->
     <nav>
-        <div class="container">Marvel Heroes</div>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
     </nav>
 
-    <!-- BANNER: the big red title -->
-    <header class="banner">
-        <h1>My Favorite Marvel Superheroes</h1>
-        <p>A tribute to the most iconic heroes of the Marvel Universe</p>
+    <!-- KEPALA: foto dan nama -->
+    <header>
+        <img class="photo" src="images/profile.jpeg" alt="My photo">
+        <h1>Hi, I'm Syarifa!</h1>
+        <p>I am aBeginner Developer | Tech Enthusiast.</p>
     </header>
 
-    <!-- HEROES: the 3 hero cards -->
-    <section class="heroes-section">
-        <div class="container">
+    <!-- TENTANG AKU -->
+    <section id="about">
+        <h2>About Me</h2>
+        <p>Hello! My name is Syarifa Hadiatussobrina. I am an Electrical Engineering graduate from the University of Mataram, Indonesia, with a strong interest in Information Technology, programming, and web development.</p>
+        <p>I enjoy learning new technologies, building creative projects, and solving problems through technology. I have experience in developing applications, managing databases, and working with various programming languages.</p>
+    </section>
 
-            <h2>Top Marvel Heroes</h2>
-            <p class="small-text">Here are some of my all-time favorites.</p>
+    <!-- KEAHLIAN -->
+    <section id="skills" class="gray">
+        <h2>My Skills</h2>
+        <span class="skill">Python</span>
+        <span class="skill">HTML</span>
+        <span class="skill">CSS</span>
+    </section>
 
-            <div class="cards">
+    <!-- PROYEK -->
+    <section id="projects">
+        <h2>My Projects</h2>
 
-                <!-- Card 1 -->
-                <div class="card">
-                    <img src="images/ironman.jpg" alt="Iron Man">
-                    <div class="card-text">
-                        <h3>Iron Man</h3>
-                        <p>Genius billionaire Tony Stark, who built a high-tech suit of armor and became Iron Man to protect the world.</p>
-                    </div>
-                </div>
-
-                <!-- Card 2 -->
-                <div class="card">
-                    <img src="images/spiderman.jpg" alt="Spider-Man">
-                    <div class="card-text">
-                        <h3>Spider-Man</h3>
-                        <p>Peter Parker, bitten by a radioactive spider, uses his powers to fight crime while juggling life as a student.</p>
-                    </div>
-                </div>
-
-                <!-- Card 3 -->
-                <div class="card">
-                    <img src="images/captainamerica.jpeg" alt="Captain America">
-                    <div class="card-text">
-                        <h3>Captain America</h3>
-                        <p>Steve Rogers, enhanced to the peak of human perfection, fights for freedom as Captain America.</p>
-                    </div>
-                </div>
-
-            </div>
+        <div class="card">
+            <img src="images/project1.jpg" alt="Project 1">
+            <h3>Discount Calculator</h3>
+            <p>A Python-based application that calculates product discounts and helps users find the final price quickly and easily.</p>
         </div>
     </section>
 
-    <!-- ABOUT: a little info about the page -->
-    <section class="about">
-        <h2>About This Page</h2>
-        <p>This website is a fan-made tribute to the Marvel superheroes who have inspired millions. No JavaScript, just pure HTML and CSS!</p>
+    <!-- KONTAK -->
+    <section id="contact" class="gray">
+        <h2>Contact Me</h2>
+        <p>Email: syarifasobrina@gmail.com</p>
+        <p>GitHub: github.com/moonbyll</p>
     </section>
 
-    <!-- FOOTER: the bottom of the page -->
+    <!-- BAWAH -->
     <footer>
-        <p>© 2026 My Marvel Favorites</p>
+        <p>© 2026 Syarifa Hadiatussobrina</p>
     </footer>
 
-      <!--
-        =====================================================
-        CSS: bagian dekorasi (cat & hiasan rumah)
-        Sebelum bagian ini ada, halaman terlihat polos!
-        =====================================================
-    -->
+
+    <!-- ===================================================== -->
+    <!-- BAGIAN 2: CSS = cat dan hiasan rumah                  -->
+    <!-- ===================================================== -->
     <style>
-        /* CSS makes the page look nice. */
-        /* The whole page */
+        /* Seluruh halaman */
         body {
-            font-family: Arial, sans-serif;
-            background-color: #eeeeee;   /* light gray */
-            margin: 0;
+            font-family: Arial, sans-serif;   /* jenis huruf */
+            margin: 0;                        /* tidak ada jarak di pinggir */
+            text-align: center;               /* semua tulisan di tengah */
+            background-color: white;
         }
 
-        /* Keeps the content in the middle of the page */
-        .container {
-            max-width: 1100px;
-            margin: 0 auto;
-            padding: 0 20px;
-        }
-
-        /* The dark bar at the top */
+        /* Menu di atas */
         nav {
-            background-color: #343a40;   /* dark gray */
+            background-color: #0f6b66;        /* hijau tua */
+            padding: 15px;                    /* ruang di dalam kotak */
+        }
+
+        nav a {
+            color: white;                     /* tulisan putih */
+            margin: 0 12px;                   /* jarak antar menu */
+            text-decoration: none;            /* hilangkan garis bawah */
+        }
+
+        /* Kepala */
+        header {
+            background-color: #1f9d8f;        /* hijau muda */
             color: white;
-            padding: 18px 0;
-            font-size: 20px;
+            padding: 50px 20px;
         }
 
-        /* The big red banner */
-        .banner {
-            background-color: #dc484b;   /* red */
+        /* Foto bulat */
+        .photo {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;               /* 50% = bulat */
+            border: 5px solid white;          /* garis tepi putih */
+            object-fit: cover;                /* foto dipotong rapi */
+        }
+
+        /* Semua bagian (About, Skills, dst.) */
+        section {
+            padding: 40px 20px;
+        }
+
+        /* Bagian dengan latar abu-abu */
+        .gray {
+            background-color: #eeeeee;
+        }
+
+        h2 {
+            color: #0f6b66;
+        }
+
+        /* Label keahlian */
+        .skill {
+            background-color: #0f6b66;
             color: white;
-            text-align: center;
-            padding: 55px 20px;
+            padding: 8px 18px;
+            border-radius: 20px;              /* sudut membulat */
+            margin: 5px;
+            display: inline-block;            /* biar bisa sejajar */
         }
 
-        .banner h1 {
-            font-size: 56px;
-        }
-
-        .banner p {
-            font-size: 20px;
-        }
-
-        /* The part with the 3 heroes */
-        .heroes-section {
-            text-align: center;
-            padding: 55px 0;
-        }
-
-        .small-text {
-            color: gray;
-        }
-
-        /* The row that holds the 3 cards */
-        .cards {
-            display: flex;               /* put the cards side by side */
-            gap: 25px;                   /* space between the cards */
-            margin-top: 40px;
-        }
-
-        /* One hero card */
+        /* Kotak proyek */
         .card {
-            flex: 1;                     /* all 3 cards are the same size */
-            border: 1px solid #dddddd;
-            border-radius: 5px;
-            text-align: left;
-            overflow: hidden;
+            border: 2px solid #0f6b66;
+            border-radius: 10px;
+            padding: 15px;
+            margin: 20px auto;                /* auto = ke tengah */
+            max-width: 350px;
         }
 
         .card img {
-            width: 100%;
-            height: 250px;
-            object-fit: cover;           /* crops the picture to fit nicely */
-            display: block;
+            width: 100%;                      /* gambar selebar kotak */
+            height: 180px;
+            object-fit: cover;
         }
 
-        .card-text {
-            padding: 16px;
-        }
-
-        /* The "About" part */
-        .about {
-            background-color: #e5e5e5;   /* a little darker gray */
-            text-align: center;
-            padding: 60px 20px;
-        }
-
-        /* The bottom of the page */
+        /* Bagian bawah */
         footer {
-            background-color: #343a40;
+            background-color: #333333;        /* abu-abu gelap */
             color: white;
-            text-align: center;
             padding: 20px;
         }
     </style>
